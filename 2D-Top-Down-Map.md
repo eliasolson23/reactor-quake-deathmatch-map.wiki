@@ -1,2 +1,2 @@
-This image shows the top-down layout for my map. The key signifies the different levels of verticality. 
+This image shows the top-down layout for my map. The key signifies the different levels of verticality. The map is designed to flow towards its center, or its core. From the center area, players can access stairs to the second floor. From the second floor they not only have drop-down access to other places on the map, but they are also able to traverse platforms by jumping to reach the top of the core, where the rocket launcher will spawn. Players will spawn along the outer ring. 
 ![2D Top Down Map](https://github.com/eliasolson23/reactor-quake-deathmatch-map/blob/main/Images/2D_TopDown_Map.jpg)
