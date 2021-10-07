@@ -6,4 +6,5 @@ Some WADS that inspired me were:
 * https://www.quaddicted.com/files/wads/oxymoron.zip_oxymoron.wad.jpg 
 ![](https://github.com/eliasolson23/reactor-quake-deathmatch-map/blob/main/Images/oxymoron_wad.jpg)
 * https://www.quaddicted.com/files/wads/rmq_techsludge.wad.jpg
+![](https://github.com/eliasolson23/reactor-quake-deathmatch-map/blob/main/Images/techsludge_wad.png)
 
